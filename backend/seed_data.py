@@ -5,7 +5,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Kaftan Dress",
         "category": "Women's Wear",
-        "price": 2499.00,
+        "price": 99.00,
         "description": "Flowing kaftan with modern tribal embroidery and an easy coastal fit.",
         "material": "Breathable Linen",
         "sizes": "XS,S,M,L,XL",
@@ -14,7 +14,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Crochet Top",
         "category": "Women's Wear",
-        "price": 1999.00,
+        "price": 49.00,
         "description": "Hand-knotted crochet top inspired by shoreline textures.",
         "material": "Cotton Yarn",
         "sizes": "XS,S,M,L",
@@ -23,7 +23,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Maxi Dress",
         "category": "Women's Wear",
-        "price": 2899.00,
+        "price": 89.00,
         "description": "Resort-ready maxi dress with wave motifs and a relaxed silhouette.",
         "material": "Cotton & Viscose",
         "sizes": "S,M,L,XL",
@@ -32,7 +32,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Linen Shirt",
         "category": "Men's Wear",
-        "price": 2199.00,
+        "price": 39.00,
         "description": "Lightweight linen shirt with subtle tribal piping on the placket.",
         "material": "100% Linen",
         "sizes": "S,M,L,XL,XXL",
@@ -41,7 +41,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Resort Shorts",
         "category": "Men's Wear",
-        "price": 1599.00,
+        "price": 19.00,
         "description": "Relaxed-fit resort shorts with woven belt detail and coconut buttons.",
         "material": "Linen & Cotton",
         "sizes": "S,M,L,XL,XXL",
@@ -50,7 +50,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Boho Bag",
         "category": "Accessories",
-        "price": 1899.00,
+        "price": 69.00,
         "description": "Fringed boho bag with beadwork and a roomy interior for beach days.",
         "material": "Woven Jute & Leather",
         "sizes": "One Size",
@@ -59,7 +59,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Beaded Anklet",
         "category": "Accessories",
-        "price": 799.00,
+        "price": 15.00,
         "description": "Stackable anklet featuring seed beads and shell charms.",
         "material": "Glass Beads & Shell",
         "sizes": "Adjustable",
@@ -68,7 +68,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Woven Sandals",
         "category": "Footwear",
-        "price": 2299.00,
+        "price": 39.00,
         "description": "Handwoven sandals with cushioned footbeds for all-day comfort.",
         "material": "Leather & Raffia",
         "sizes": "5,6,7,8,9,10",
@@ -77,7 +77,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Beaded Flats",
         "category": "Footwear",
-        "price": 1999.00,
+        "price": 19.00,
         "description": "Slide-on flats detailed with coral-inspired beadwork.",
         "material": "Vegan Leather",
         "sizes": "5,6,7,8,9,10",
@@ -86,7 +86,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Shell Necklace",
         "category": "Jewelry / Chains",
-        "price": 1299.00,
+        "price": 9.00,
         "description": "Layered shell necklace with hammered metal charms.",
         "material": "Shell & Brass",
         "sizes": "One Size",
@@ -95,7 +95,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Tribal Earrings",
         "category": "Jewelry / Chains",
-        "price": 999.00,
+        "price": 5.00,
         "description": "Statement earrings with etched tribal discs and bead drops.",
         "material": "Brass & Glass",
         "sizes": "One Size",
@@ -104,7 +104,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Coastal Nude Tint",
         "category": "Beauty (Lip Shades)",
-        "price": 649.00,
+        "price": 19.00,
         "description": "Moisturizing lip tint that delivers a soft nude sheen.",
         "material": "Aloe, Coconut Oil",
         "sizes": "One Size",
@@ -113,7 +113,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Coral Lip Tint",
         "category": "Beauty (Lip Shades)",
-        "price": 599.00,
+        "price": 15.00,
         "description": "Buildable coral tint with SPF protection for beach days.",
         "material": "Shea Butter, Mineral Pigments",
         "sizes": "One Size",
@@ -122,7 +122,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Neo Tribal Minimal",
         "category": "Tattoo Styles (Temporary)",
-        "price": 349.00,
+        "price": 3.00,
         "description": "Minimalist temporary tattoo set with crisp tribal lines.",
         "material": "Non-toxic Temporary Ink",
         "sizes": "Small, Medium",
@@ -131,7 +131,7 @@ PRODUCT_CATALOG = [
     {
         "name": "Wave Stripe Tattoo",
         "category": "Tattoo Styles (Temporary)",
-        "price": 329.00,
+        "price": 2.00,
         "description": "Wave stripe temporary tattoo inspired by tidal patterns.",
         "material": "Non-toxic Temporary Ink",
         "sizes": "Medium, Large",
